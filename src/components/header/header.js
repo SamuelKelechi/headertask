@@ -10,6 +10,7 @@ const header = () => {
         <a href='' >Contact</a>
         <a href='' >Donate</a>
         <div>Welcome</div>
+        Another Banger
       </div>
     </header>
     </div>
